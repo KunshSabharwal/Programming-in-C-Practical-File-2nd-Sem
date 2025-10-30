@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="DeLL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-02-12 09:50:12 PM"/>
+        <attribute name="created" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMi0xMjswOTozMjoyOCBQTTsyNTA0"/>
+        <attribute name="edited" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMi0xMjswOTo1MDoxMiBQTTsxOzI2MDU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, sum, mul, div, sub" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <assign variable="sum" expression="a+b"/>
+            <assign variable="mul" expression="a*b"/>
+            <assign variable="div" expression="a/b"/>
+            <assign variable="sub" expression="a-b"/>
+            <output expression="sum" newline="True"/>
+            <output expression="mul" newline="True"/>
+            <output expression="div" newline="True"/>
+            <output expression="sub" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

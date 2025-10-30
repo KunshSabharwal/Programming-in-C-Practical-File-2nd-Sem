@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="DeLL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-02-19 02:37:12 PM"/>
+        <attribute name="created" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMi0xOTswMjozMzoxMyBQTTsyNDk5"/>
+        <attribute name="edited" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMi0xOTswMjozNzoxMiBQTTsxOzI2MTA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <if expression="a&gt;b &amp;&amp; a&gt;c">
+                <then>
+                    <output expression="&quot;a is largest&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="b&gt;a &amp;&amp; b&gt;c">
+                        <then>
+                            <output expression="&quot;b is largest&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;c is largest&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

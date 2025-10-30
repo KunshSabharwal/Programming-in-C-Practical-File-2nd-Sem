@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="DeLL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-04-22 08:54:54 PM"/>
+        <attribute name="created" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wNC0yMjswODo0NDo0NyBQTTsyNTEw"/>
+        <attribute name="edited" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wNC0yMjswODo1NDo1NCBQTTsxOzI2MTc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="str1" type="String" array="False" size=""/>
+            <declare name="i, j, length, flag" type="Integer" array="False" size=""/>
+            <input variable="str1"/>
+            <assign variable="flag" expression="1"/>
+            <assign variable="i" expression="0"/>
+            <assign variable="length" expression="strlen(str1)"/>
+            <assign variable="j" expression="length-1"/>
+            <for variable="i" start="0" end="i&lt;length/2" direction="inc" step="1">
+                <for variable="j" start="length - 1" end="j&gt;length/2" direction="dec" step="1">
+                    <if expression="str1[i]!=str1[j]">
+                        <then>
+                            <assign variable="flag" expression="0"/>
+                        </then>
+                        <else/>
+                    </if>
+                </for>
+            </for>
+            <if expression="flag==1">
+                <then>
+                    <output expression="&quot;String is palindrome&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;String is not a palindrome&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

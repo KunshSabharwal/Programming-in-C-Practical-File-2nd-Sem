@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="DeLL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-04-22 10:44:21 PM"/>
+        <attribute name="created" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wNC0yMjsxMDozNjo0MCBQTTsyNDk3"/>
+        <attribute name="edited" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wNC0yMjsxMDo0NDoyMSBQTTsxOzI2MDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="arr1" type="Integer" array="True" size="20"/>
+            <declare name="item, size, index, i" type="Integer" array="False" size=""/>
+            <input variable="size"/>
+            <for variable="i" start="0" end="i&lt;size" direction="inc" step="1">
+                <input variable="arr1[i]"/>
+            </for>
+            <input variable="item"/>
+            <assign variable="index" expression="bsearch(arr1,size,item)"/>
+            <if expression="index==-1">
+                <then>
+                    <output expression="&quot;Element not found&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Element found at position&quot;" newline="True"/>
+                    <output expression="index+1" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

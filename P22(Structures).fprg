@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="DeLL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-04-24 11:10:43 PM"/>
+        <attribute name="created" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wNC0yNDsxMDo1MDo0OSBQTTsyNTA0"/>
+        <attribute name="edited" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wNC0yNDsxMToxMDo0MyBQTTsxOzI2MDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, x, j" type="Integer" array="False" size=""/>
+            <input variable="x"/>
+            <for variable="i" start="0" end="x" direction="inc" step="1">
+                <input variable="rollno"/>
+                <input variable="name"/>
+                <input variable="branch"/>
+                <input variable="section"/>
+                <input variable="percentage"/>
+            </for>
+            <for variable="j" start="o" end="x" direction="inc" step="1">
+                <output expression="rollno" newline="True"/>
+                <output expression="name" newline="True"/>
+                <output expression="branch" newline="True"/>
+                <output expression="section" newline="True"/>
+                <output expression="percentage" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

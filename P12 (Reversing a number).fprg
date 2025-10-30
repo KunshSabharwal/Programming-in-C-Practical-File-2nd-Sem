@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="DeLL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-03-16 01:07:57 PM"/>
+        <attribute name="created" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMy0xNjswMTowMzowOSBQTTsyNDk4"/>
+        <attribute name="edited" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMy0xNjswMTowNzo1NyBQTTsxOzI2MTM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="num, ReversedNumber, remainder" type="Integer" array="False" size=""/>
+            <assign variable="ReversedNumber" expression="0"/>
+            <output expression="&quot;Enter the Integer:-&quot;" newline="True"/>
+            <input variable="num"/>
+            <while expression="num!=0">
+                <assign variable="remainder" expression="num%10"/>
+                <assign variable="ReversedNumber" expression="ReversedNumber*10+remainder"/>
+                <assign variable="num" expression="num/10"/>
+            </while>
+            <output expression="ReversedNumber" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

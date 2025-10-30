@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="DeLL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-04-22 10:51:05 PM"/>
+        <attribute name="created" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wNC0yMjsxMDo0NzowNCBQTTsyNDk5"/>
+        <attribute name="edited" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wNC0yMjsxMDo1MTowNSBQTTsxOzI2MDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="arr1" type="Integer" array="True" size="20"/>
+            <declare name="size, i, flag, num, pos" type="Integer" array="False" size=""/>
+            <assign variable="flag" expression="0"/>
+            <input variable="size"/>
+            <for variable="i" start="0" end="i&lt;size" direction="inc" step="1">
+                <input variable="arr1[i]"/>
+            </for>
+            <input variable="num"/>
+            <for variable="i" start="0" end="i&lt;size" direction="inc" step="1">
+                <if expression="arr1[i]==num">
+                    <then>
+                        <assign variable="flag" expression="1"/>
+                        <assign variable="pos" expression="i"/>
+                        <breakpoint expression="" always="True"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <if expression="flag==0">
+                <then>
+                    <output expression="&quot;Element not found in the array&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Element found at position&quot;" newline="True"/>
+                    <output expression="pos+1" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

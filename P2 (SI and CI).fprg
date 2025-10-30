@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="DeLL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-02-12 10:28:07 PM"/>
+        <attribute name="created" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMi0xMjsxMDowOToyMyBQTTsyNDk1"/>
+        <attribute name="edited" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMi0xMjsxMDoyODowNyBQTTsxOzI2MDY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="p, r, t, si, ci, amt1, amt2" type="Integer" array="False" size=""/>
+            <comment text="SIMPLE INTEREST&#13;&#10;"/>
+            <input variable="p"/>
+            <input variable="r"/>
+            <input variable="t"/>
+            <assign variable="si" expression="((p*r*t)/100)"/>
+            <assign variable="amt1" expression="p+si"/>
+            <output expression="si" newline="True"/>
+            <output expression="amt1" newline="True"/>
+            <comment text="COMPOUND INTEREST&#13;&#10;"/>
+            <assign variable="amt2" expression="p*pow((1+r/100),t)"/>
+            <assign variable="ci" expression="amt2-p"/>
+            <output expression="ci" newline="True"/>
+            <output expression="amt2" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

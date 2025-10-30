@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="DeLL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-04-12 12:58:34 PM"/>
+        <attribute name="created" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wNC0xMjsxMjo0NjoyOSBQTTsyNTA2"/>
+        <attribute name="edited" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wNC0xMjsxMjo1ODozNCBQTTsxOzI2MTM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="String" array="False" size=""/>
+            <output expression="&quot;Select from the options below&quot;" newline="True"/>
+            <output expression="&quot; a Addition of two matrices  b Subtraction of two matrices  c Upper and Lower Triangular Matrix  d Transpose of matrices  e Product of two matrices&quot;" newline="True"/>
+            <input variable="n"/>
+            <if expression="n==a">
+                <then>
+                    <call expression="InputTwoMatricesAdd"/>
+                    <breakpoint expression="" always="True"/>
+                </then>
+                <else>
+                    <if expression="n==b">
+                        <then>
+                            <call expression="InputTwoMatricesSubtract"/>
+                            <breakpoint expression="" always="True"/>
+                        </then>
+                        <else>
+                            <if expression="n==c">
+                                <then>
+                                    <call expression="InputMatrixUpperLowerTriangular"/>
+                                    <breakpoint expression="" always="True"/>
+                                </then>
+                                <else>
+                                    <if expression="n==d">
+                                        <then>
+                                            <call expression="InputMatrixTranspose"/>
+                                            <breakpoint expression="" always="True"/>
+                                        </then>
+                                        <else>
+                                            <if expression="n==e">
+                                                <then>
+                                                    <call expression="InputTwoMatricesMultiply"/>
+                                                    <breakpoint expression="" always="True"/>
+                                                </then>
+                                                <else/>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

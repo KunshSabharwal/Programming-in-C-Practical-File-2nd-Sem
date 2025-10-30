@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="DeLL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-03-04 11:13:26 PM"/>
+        <attribute name="created" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMy0wNDsxMTowNjo1MCBQTTsyNDk1"/>
+        <attribute name="edited" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMy0wNDsxMToxMzoyNiBQTTsxOzI2MDQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, first, second, sum, i" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <assign variable="first" expression="0"/>
+            <assign variable="second" expression="1"/>
+            <assign variable="sum" expression="0"/>
+            <output expression="first" newline="True"/>
+            <output expression="second" newline="True"/>
+            <for variable="i" start="0" end="n-2" direction="inc" step="1">
+                <assign variable="sum" expression="first+second"/>
+                <output expression="sum" newline="True"/>
+                <assign variable="first" expression="second"/>
+                <assign variable="second" expression="sum"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

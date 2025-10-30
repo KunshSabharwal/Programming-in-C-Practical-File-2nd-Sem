@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="DeLL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-02-19 04:05:57 PM"/>
+        <attribute name="created" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMi0xOTswMzo1ODozNiBQTTsyNTEy"/>
+        <attribute name="edited" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMi0xOTswNDowNTo1NyBQTTsxOzI2MTY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c, temp" type="Real" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <assign variable="temp" expression="b"/>
+            <assign variable="b" expression="b*(pow((4*a*c),0.5))"/>
+            <output expression="b" newline="True"/>
+            <assign variable="b" expression="temp"/>
+            <assign variable="b" expression="pow(a,2)+(b*c)"/>
+            <output expression="b" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

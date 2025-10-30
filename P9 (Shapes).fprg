@@ -1,0 +1,87 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="DeLL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-03-16 12:41:25 PM"/>
+        <attribute name="created" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMy0xNjsxMTo1MzozNSBBTTsyNDg4"/>
+        <attribute name="edited" value="RGVMTDtLVU5TSC1MQVBUT1A7MjAyNC0wMy0xNjsxMjo0MToyNSBQTTsxOzI2MDg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ans, circleradius, ans2, length, bre, ans3, slen, coneradius, ans4, chei, cyradius, ans5" type="Real" array="False" size=""/>
+            <output expression="&quot;Enter the respective number associated with the shape whose area you want to find:-&quot;" newline="True"/>
+            <output expression="&quot;1.Square&quot;" newline="True"/>
+            <output expression="&quot;2.Circle&quot;" newline="True"/>
+            <output expression="&quot;3.Rectangle&quot;" newline="True"/>
+            <output expression="&quot;4.Cone&quot;" newline="True"/>
+            <output expression="&quot;5.Cylinder&quot;" newline="True"/>
+            <output expression="&quot;Enter your choice:-&quot;" newline="True"/>
+            <input variable="n"/>
+            <if expression="n==1">
+                <then>
+                    <output expression="&quot;Enter the square's side:-&quot;" newline="True"/>
+                    <input variable="side"/>
+                    <assign variable="ans" expression="pow(side,2)"/>
+                    <output expression="ans" newline="True"/>
+                    <breakpoint expression="" always="True"/>
+                </then>
+                <else>
+                    <if expression="n==2">
+                        <then>
+                            <output expression="&quot;Enter the circle's radius:-&quot;" newline="True"/>
+                            <input variable="circleradius"/>
+                            <assign variable="ans2" expression="3.14*pow(circleradius,2)"/>
+                            <output expression="ans2" newline="True"/>
+                            <breakpoint expression="" always="True"/>
+                        </then>
+                        <else>
+                            <if expression="n==3">
+                                <then>
+                                    <output expression="&quot;Enter the Rectangle's Length:-&quot;" newline="True"/>
+                                    <input variable="length"/>
+                                    <output expression="&quot;Enter the Rectangle's Breadth:-&quot;" newline="True"/>
+                                    <input variable="bre"/>
+                                    <assign variable="ans3" expression="length*bre"/>
+                                    <output expression="ans3" newline="True"/>
+                                    <breakpoint expression="" always="True"/>
+                                </then>
+                                <else>
+                                    <if expression="n==4">
+                                        <then>
+                                            <output expression="&quot;Enter the cone's slant height:-&quot;" newline="True"/>
+                                            <input variable="slen"/>
+                                            <output expression="&quot;Enter the Cone's Radius:-&quot;" newline="True"/>
+                                            <input variable="coneradius"/>
+                                            <assign variable="ans4" expression="3.14*pow(coneradius,2)+3.14*coneradius*slen"/>
+                                            <output expression="ans4" newline="True"/>
+                                            <breakpoint expression="" always="True"/>
+                                        </then>
+                                        <else>
+                                            <if expression="n==5">
+                                                <then>
+                                                    <output expression="&quot;Enter the Cylinder's Height:-&quot;" newline="True"/>
+                                                    <input variable="chei"/>
+                                                    <output expression="&quot;Enter the Cylinder's Radius:-&quot;" newline="True"/>
+                                                    <input variable="cyradius"/>
+                                                    <assign variable="ans5" expression="2*3.14*pow(cyradius,2)+3.14*cyradius*chei"/>
+                                                    <output expression="ans5" newline="True"/>
+                                                    <breakpoint expression="" always="True"/>
+                                                </then>
+                                                <else>
+                                                    <output expression="&quot;Invalid Output&quot;" newline="True"/>
+                                                </else>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
